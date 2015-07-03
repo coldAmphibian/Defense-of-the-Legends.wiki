@@ -46,7 +46,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Jayce](http://leagueoflegends.wikia.com/wiki/Jayce)  | None | None | None | None | None
 [Jinx](http://leagueoflegends.wikia.com/wiki/Jinx)  | None | None | None | None | None
 [Karma](http://leagueoflegends.wikia.com/wiki/Karma)  | None | None | None | None | None
-[Karthus](http://leagueoflegends.wikia.com/wiki/Karthus)  | None | None | None | None | None
+[Karthus](http://leagueoflegends.wikia.com/wiki/Karthus)  | capruce@gmail.com | None | None | None | None
 [Kassadin](http://leagueoflegends.wikia.com/wiki/Kassadin)  | capruce@gmail.com | None | None | None | None
 [Katarina](http://leagueoflegends.wikia.com/wiki/Katarina)  | None | None | None | None | None
 [Kayle](http://leagueoflegends.wikia.com/wiki/Kayle)  | None | None | None | None | None
@@ -117,12 +117,12 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Volibear](http://leagueoflegends.wikia.com/wiki/Volibear)  | None | None | None | None | None
 [Warwick](http://leagueoflegends.wikia.com/wiki/Warwick)  | None | None | None | None | None
 [Wukong](http://leagueoflegends.wikia.com/wiki/Wukong)  | None | None | None | None | None
-[Xerath](http://leagueoflegends.wikia.com/wiki/Xerath)  | None | None | None | None | None
+[Xerath](http://leagueoflegends.wikia.com/wiki/Xerath)  | capruce@gmail.com | None | None | None | None
 [Xin Zhao](http://leagueoflegends.wikia.com/wiki/Xin_Zhao)  | None | None | None | None | None
 [Yasuo](http://leagueoflegends.wikia.com/wiki/Yasuo)  | brunorochaesilva@gmail.com | None | None | None | None
 [Yorick](http://leagueoflegends.wikia.com/wiki/Yorick)  | None | None | None | None | None
 [Zac](http://leagueoflegends.wikia.com/wiki/Zac)  | None | None | None | None | None
 [Zed](http://leagueoflegends.wikia.com/wiki/Zed)  | None | None | None | None | None
 [Ziggs](http://leagueoflegends.wikia.com/wiki/Ziggs)  | None | None | None | None | None
-[Zilean](http://leagueoflegends.wikia.com/wiki/Zilean)  | None | None | None | None | None
-[Zyra](http://leagueoflegends.wikia.com/wiki/Zyra)  | None | None | None | None | None
+[Zilean](http://leagueoflegends.wikia.com/wiki/Zilean)  | capruce@gmail.com | None | None | None | None
+[Zyra](http://leagueoflegends.wikia.com/wiki/Zyra)  | capruce@gmail.com | None | None | None | None
