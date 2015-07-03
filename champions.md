@@ -75,7 +75,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Nunu](http://leagueoflegends.wikia.com/wiki/Nunu)  | robotdevilinside@gmail.com | None | None | None | None
 [Olaf](http://leagueoflegends.wikia.com/wiki/Olaf)  | None | None | None | None | None
 [Orianna](http://leagueoflegends.wikia.com/wiki/Orianna)  | None | None | None | None | None
-[Pantheon](http://leagueoflegends.wikia.com/wiki/Pantheon)  | None | None | None | None | None
+[Pantheon](http://leagueoflegends.wikia.com/wiki/Pantheon)  | kingmirazz@gmail.com | None | None | None | None
 [Poppy](http://leagueoflegends.wikia.com/wiki/Poppy)  | None | None | None | None | None
 [Quinn](http://leagueoflegends.wikia.com/wiki/Quinn)  | None | None | None | None | None
 [Rammus](http://leagueoflegends.wikia.com/wiki/Rammus)  | None | None | None | None | None
