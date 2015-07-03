@@ -34,7 +34,7 @@ Earth Spirit | |
 Earthshaker | |
 Elder Titan | |
 Ember Spirit | |
-Enchantress | |
+Enchantress | Zyra | capruce@gmail.com
 Enigma | |
 Faceless Void | |
 Gyrocopter | |
@@ -61,12 +61,12 @@ Mirana | |
 Morphling | |
 Naga Siren | |
 Nature's Prophet | |
-Necrophos | |
+Necrophos | Karthus | capruce@gmail.com
 Night Stalker | |
 Nyx Assassin | |
 Ogre Magi | |
 Omniknight | |
-Oracle | |
+Oracle | Zilean | capruce@gmail.com
 Outhouse Decorator | |
 Phantom Lancer | |
 Phoenix | |
