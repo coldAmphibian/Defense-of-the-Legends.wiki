@@ -40,7 +40,7 @@ Faceless Void | |
 Gyrocopter | |
 Huskar | |
 Invoker | |
-Io | |
+Io | Sona | kingmirazz@gmail.com
 Jakiro | |
 Juggernaut | |
 Keeper of the Light | |
@@ -65,7 +65,7 @@ Necrophos | Karthus | capruce@gmail.com
 Night Stalker | |
 Nyx Assassin | |
 Ogre Magi | |
-Omniknight | |
+Omniknight | Taric | kingmirazz@gmail.com
 Oracle | Zilean | capruce@gmail.com
 Outhouse Decorator | |
 Phantom Lancer | |
