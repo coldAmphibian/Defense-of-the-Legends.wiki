@@ -97,7 +97,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Swain](http://leagueoflegends.wikia.com/wiki/Swain)  | None | None | None | None | None
 [Syndra](http://leagueoflegends.wikia.com/wiki/Syndra)  | None | None | None | None | None
 [Talon](http://leagueoflegends.wikia.com/wiki/Talon)  | None | None | None | None | None
-[Taric](http://leagueoflegends.wikia.com/wiki/Taric)  | None | None | None | None | None
+[Taric](http://leagueoflegends.wikia.com/wiki/Taric)  | kingmirazz@gmail.com | None | None | None | None
 [Teemo](http://leagueoflegends.wikia.com/wiki/Teemo)  | capruce@gmail.com | None | None | None | None
 [Thresh](http://leagueoflegends.wikia.com/wiki/Thresh)  | None | None | None | None | None
 [Tristana](http://leagueoflegends.wikia.com/wiki/Tristana)  | None | None | None | None | None
