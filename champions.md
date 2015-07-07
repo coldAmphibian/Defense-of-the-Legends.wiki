@@ -48,7 +48,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Karma](http://leagueoflegends.wikia.com/wiki/Karma)  | None | None | None | None | None
 [Karthus](http://leagueoflegends.wikia.com/wiki/Karthus)  | capruce@gmail.com | None | None | None | None
 [Kassadin](http://leagueoflegends.wikia.com/wiki/Kassadin)  | capruce@gmail.com | None | None | None | None
-[Katarina](http://leagueoflegends.wikia.com/wiki/Katarina)  | None | None | None | None | None
+[Katarina](http://leagueoflegends.wikia.com/wiki/Katarina)  | capruce@gmail.com | None | None | None | None
 [Kayle](http://leagueoflegends.wikia.com/wiki/Kayle)  | None | None | None | None | None
 [Kennen](http://leagueoflegends.wikia.com/wiki/Kennen)  | None | None | None | None | None
 [Kha'Zix](http://leagueoflegends.wikia.com/wiki/Kha%27Zix)  | None | None | None | None | None
@@ -56,7 +56,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [LeBlanc](http://leagueoflegends.wikia.com/wiki/LeBlanc)  | None | None | None | None | None
 [Lee Sin](http://leagueoflegends.wikia.com/wiki/Lee_Sin)  | None | None | None | None | None
 [Leona](http://leagueoflegends.wikia.com/wiki/Leona)  | kingmirazz@gmail.com | None | None | None | None
-[Lissandra](http://leagueoflegends.wikia.com/wiki/Lissandra)  | None | None | None | None | None
+[Lissandra](http://leagueoflegends.wikia.com/wiki/Lissandra)  | capruce@gmail.com | None | None | None | None
 [Lucian](http://leagueoflegends.wikia.com/wiki/Lucian)  | None | None | None | None | None
 [Lulu](http://leagueoflegends.wikia.com/wiki/Lulu)  | None | None | None | None | None
 [Lux](http://leagueoflegends.wikia.com/wiki/Lux)  | capruce@gmail.com | None | None | None | None
@@ -98,7 +98,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Syndra](http://leagueoflegends.wikia.com/wiki/Syndra)  | None | None | None | None | None
 [Talon](http://leagueoflegends.wikia.com/wiki/Talon)  | None | None | None | None | None
 [Taric](http://leagueoflegends.wikia.com/wiki/Taric)  | None | None | None | None | None
-[Teemo](http://leagueoflegends.wikia.com/wiki/Teemo)  | None | None | None | None | None
+[Teemo](http://leagueoflegends.wikia.com/wiki/Teemo)  | capruce@gmail.com | None | None | None | None
 [Thresh](http://leagueoflegends.wikia.com/wiki/Thresh)  | None | None | None | None | None
 [Tristana](http://leagueoflegends.wikia.com/wiki/Tristana)  | None | None | None | None | None
 [Trundle](http://leagueoflegends.wikia.com/wiki/Trundle)  | None | None | None | None | None
