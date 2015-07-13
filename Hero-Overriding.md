@@ -38,7 +38,7 @@ Enchantress | Zyra | capruce@gmail.com
 Enigma | |
 Faceless Void | |
 Gyrocopter | |
-Huskar | |
+Huskar | Pantheon | kingmirazz@gmail.com
 Invoker | |
 Io | Sona | kingmirazz@gmail.com
 Jakiro | |
