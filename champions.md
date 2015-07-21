@@ -112,7 +112,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Veigar](http://leagueoflegends.wikia.com/wiki/Veigar)  | capruce@gmail.com | None | None | None | None
 [Vel'Koz](http://leagueoflegends.wikia.com/wiki/Vel%27Koz)  | None | None | None | None | None
 [Vi](http://leagueoflegends.wikia.com/wiki/Vi)  | None | None | None | None | None
-[Viktor](http://leagueoflegends.wikia.com/wiki/Viktor)  | None | None | None | None | None
+[Viktor](http://leagueoflegends.wikia.com/wiki/Viktor)  | kingmirazz@gmail.com | None | None | None | None
 [Vladimir](http://leagueoflegends.wikia.com/wiki/Vladimir)  | None | None | None | None | None
 [Volibear](http://leagueoflegends.wikia.com/wiki/Volibear)  | None | None | None | None | None
 [Warwick](http://leagueoflegends.wikia.com/wiki/Warwick)  | None | None | None | None | None
