@@ -76,7 +76,7 @@ Pugna | |
 Queen of Pain | |
 Razor | |
 Riki | |
-Rubick | |
+Rubick | Viktor | kingmirazz@gmail.com
 Sand King | |
 Shadow Demon | |
 Shadow Fiend | |
