@@ -46,3 +46,5 @@ Extra information should be put on green text, using Note0 notation.
 E.g.
 "DOTA_Tooltip_ability_ezreal_essence_flux_Note0" "If the circumstances permit, Ezreal can increase his own attack speed with Essence Flux."
 
+Also always copy the full content of addon_english.txt into addon_english_utf8.txt in order to git diff keep track of changes
+
