@@ -48,3 +48,28 @@ E.g.
 
 Also always copy the full content of addon_english.txt into addon_english_utf8.txt in order to git diff keep track of changes
 
+If you want to make a ability a innate, it should be place as Ability4 on the hero(using a AbilityLayout "5")
+
+Then on the ability KV
+
+```
+"01"
+{
+	"var_type"					"FIELD_INTEGER"
+	"champion_passive"			"1"
+}
+```
+This will make the spell to auto learn as soon as the hero spawn, and not being upgraded by skill points.
+
+if you want something to scale by level, like Leona innate, you need to add a AbilitySpecial on it's KV like:
+```
+"02"
+{
+	"var_type"				"FIELD_INTEGER"  // or FIELD_FLOAT if needed
+	"level_scale"				"1 1 2 2 3 3 4 4 5 5 6 6 7 7 8 8 9 9"
+
+}
+```
+This is a direct 1:1 relationship, 
+
+So level of passive will be 2 in level 3 (third value of Level scale), and level 9 on levels 17 and 18 (17th and 18th index  on level_scale)
