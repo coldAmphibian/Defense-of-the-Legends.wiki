@@ -53,7 +53,7 @@ Lina | |
 Lion | Veigar | capruce@gmail.com
 Lone Druid | |
 Luna | |
-Lycan | |
+Lycan | Udyr | kingmirazz@gmail.com
 Magnus | |
 Medusa | |
 Meepo | |
