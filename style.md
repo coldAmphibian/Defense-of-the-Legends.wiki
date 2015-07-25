@@ -73,3 +73,7 @@ if you want something to scale by level, like Leona innate, you need to add a Ab
 This is a direct 1:1 relationship, 
 
 So level of passive will be 2 in level 3 (third value of Level scale), and level 9 on levels 17 and 18 (17th and 18th index  on level_scale)
+
+Always think on a D.R.Y approach for code (don't repeat yourself), and avoid overly doing this on DataDriven (Keyvalues), because they can't scale with AP/AD and are very limited with special interactions. This makes hard to make a full port of the hero.
+
+Also always use IsChampion() when trying to get champions properties like ability power. If done correctly this will make Rubick to be able to steal these spells in future without breaking the game!
