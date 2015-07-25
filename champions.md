@@ -105,7 +105,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Tryndamere](http://leagueoflegends.wikia.com/wiki/Tryndamere)  | None | None | None | None | None
 [Twisted Fate](http://leagueoflegends.wikia.com/wiki/Twisted_Fate)  | None | None | None | None | None
 [Twitch](http://leagueoflegends.wikia.com/wiki/Twitch)  | None | None | None | None | None
-[Udyr](http://leagueoflegends.wikia.com/wiki/Udyr)  | None | None | None | None | None
+[Udyr](http://leagueoflegends.wikia.com/wiki/Udyr)  | kingmirazz@gmail.com | None | None | None | None
 [Urgot](http://leagueoflegends.wikia.com/wiki/Urgot)  | None | None | None | None | None
 [Varus](http://leagueoflegends.wikia.com/wiki/Varus)  | None | None | None | None | None
 [Vayne](http://leagueoflegends.wikia.com/wiki/Vayne)  | None | None | None | None | None
