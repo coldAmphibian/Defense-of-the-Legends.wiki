@@ -118,7 +118,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Warwick](http://leagueoflegends.wikia.com/wiki/Warwick)  | None | None | None | None | None
 [Wukong](http://leagueoflegends.wikia.com/wiki/Wukong)  | None | None | None | None | None
 [Xerath](http://leagueoflegends.wikia.com/wiki/Xerath)  | capruce@gmail.com | None | None | None | None
-[Xin Zhao](http://leagueoflegends.wikia.com/wiki/Xin_Zhao)  | None | None | None | None | None
+[Xin Zhao](http://leagueoflegends.wikia.com/wiki/Xin_Zhao)  | kingmirazz@gmail.com | None | None | None | None
 [Yasuo](http://leagueoflegends.wikia.com/wiki/Yasuo)  | brunorochaesilva@gmail.com | None | None | None | None
 [Yorick](http://leagueoflegends.wikia.com/wiki/Yorick)  | None | None | None | None | None
 [Zac](http://leagueoflegends.wikia.com/wiki/Zac)  | None | None | None | None | None
